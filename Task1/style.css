@@ -1,0 +1,127 @@
+body {
+    background: #e3f2fd;
+    margin: 0;
+}
+
+h1 {
+    color: #902857;
+    font-size: 4rem;
+    display: flex;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+.about-me {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fcf;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 20px;
+    max-width: 500px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    transform: scale(0.95);
+    transition: transform 0.6s ease;
+    margin-top: 0;
+}
+
+.about-me:hover {
+    transform: scale(1);
+}
+
+.about-me h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 0;
+    font-size: 2rem;
+    color: #902857;
+    font-weight: 700px;
+    text-shadow: color(from color srgb r g b);
+}
+
+.about-me img {
+    width: 50%;
+    height: 50%;
+    border-radius: 50%;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    border: sloid black 0px;
+    display: block;
+    margin: 0 auto;
+}
+
+.about-me p {
+    border-left: 6px solid rgba(119, 9, 9, 0.8);
+    border-radius: 6px;
+    margin: 20px 0;
+    padding: 0 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    line-height: 1.5;
+    color: rgba(116, 26, 26, 0.8);
+}
+
+@media(max-width: 600px) {
+    .heading-line h1 {
+        font-size: 1.4rem;
+    }
+
+    .about-me {
+        padding: 1.3rem;
+    }
+
+    .about-me p {
+        font-size: 1rem;
+    }
+
+    .about-me img {
+        width: 120px;
+        height: 120px;
+    }
+
+}
+
+.interaction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.interaction h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #902857;
+    font-size: 2rem;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+button {
+    background-color: #902857;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    font-weight: 700;
+}
+
+button:hover {
+    background-color: #b02c6a;
+}
+
+.vibe-message {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #902857;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    text-align: center;
+    min-height: 2.5rem;
+    transition: opacity 0.3s ease;
+    font-weight: 800;
+    margin-bottom: 2rem;
+}

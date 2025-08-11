@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=...&display=swap" rel="stylesheet">
+    <title>About me</title>
+</head>
+
+<body>
+    <div class="heading">
+        <h1>Nice to meet you</h1>
+    </div>
+
+    <div class="about-me">
+        <img src="me.jpg" alt="my-picture">
+
+        <p>
+            "Hi, I’m Ayush Kumar, a passionate web developer with a strong focus on creating modern, responsive, and
+            user-friendly websites. I specialize in HTML, CSS, JavaScript, and frameworks like React, ensuring
+            high-quality and efficient web solutions. With a keen eye for design and performance, I aim to deliver
+            seamless digital experiences. I enjoy learning new technologies and keeping up with industry trends. My goal
+            is to help businesses and individuals bring their ideas to life through clean, functional, and creative
+            code."
+        </p>
+    </div>
+
+    <div class="interaction">
+        <h2>What's your goal today?</h2>
+
+        <div class="buttons">
+            <button onclick="ShowMessage('build something new today')">
+                Build something new today
+            </button>
+
+            <button onclick="ShowMessage('learn something new today')">
+                Learn something new today
+            </button>
+
+            <button onclick="ShowMessage('just relax today')">
+                Just relax today
+            </button>
+            <div id="vibe-message" class="vibe-message"></div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
